@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Mælir</title>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Thu, 24 Dec 2026 22:02:19 +0100</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.2.0/Maelir-1.2.0.zip" length="4860259" type="application/octet-stream" sparkle:edSignature="ADo8Z25mmzskao25YWQbmxaq8G/fjERmvHjIprx6ibcY0CU17JtjIW22qZUjYzzkqmjVXIA42A7tnuwDR7+gCg=="/>
+        </item>
+    </channel>
+</rss>
