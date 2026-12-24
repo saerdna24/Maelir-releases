@@ -7,8 +7,7 @@ Preise und Zahlungen eingeben, und am Jahresende steht fest, wer wem wie viel za
 
 ## Download
 
-Noch ist keine Version veröffentlicht. Die erste erscheint unter
-**[Releases](https://github.com/saerdna24/Maelir-releases/releases)**.
+**[Neueste Version herunterladen](https://github.com/saerdna24/Maelir-releases/releases/latest)**
 
 Laden Sie dort unter **Assets** die Datei **`Maelir-X.Y.Z.zip`** herunter. Die Einträge
 „Source code“ fügt GitHub automatisch hinzu; sie enthalten nicht die App.
