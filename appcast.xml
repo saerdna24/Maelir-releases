@@ -3,6 +3,17 @@
     <channel>
         <title>Mælir</title>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Fri, 25 Dec 2026 12:35:41 +0100</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.2.1/Maelir-1.2.1.zip" length="4862152" type="application/octet-stream" sparkle:edSignature="AyGJFoV8gMIce4FBXhLPRPiLPFrLGQ7O6dcKZ4+SPlgOM5QmirazCNsCt6e17TO4wBaQ9XkuHNi9jsjvw948Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.2.1/Maelir45-41.delta" sparkle:deltaFrom="41" length="18694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9mfPNecHv4NoX8RAQSjOMuQS1/GS99VG1L9GxAsgf5M3W6rkXuJxXiPUvUwrL1gPsuxTuAHG2OAca/3+x9a8Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Thu, 24 Dec 2026 22:02:19 +0100</pubDate>
             <sparkle:version>41</sparkle:version>
