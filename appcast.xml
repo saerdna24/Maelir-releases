@@ -3,6 +3,21 @@
     <channel>
         <title>Mælir</title>
         <item>
+            <title>1.5.0</title>
+            <pubDate>Mon, 28 Dec 2026 17:40:21 +0100</pubDate>
+            <sparkle:version>90</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.5.0/Maelir-1.5.0.zip" length="7569517" type="application/octet-stream" sparkle:edSignature="KmSa16xiNFcbrObKub6nee+FlOb2ZIJLqc/OfInPe5YXSthShXNaLsX/tOjdfkJGPzI5n9YbMq3NLs7ZAAubBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.5.0/Maelir90-82.delta" sparkle:deltaFrom="82" length="3289966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+1Xwtora68vHHXgvFHDqyuN3zg7aDPIkLHad2Er9/LMQU8LZF+FL6sthmowALi9Bewt7iriLr9XRATb32R6hBQ=="/>
+                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.5.0/Maelir90-73.delta" sparkle:deltaFrom="73" length="3641466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wg9B7OMg3NDxvvm6HhpuvMbi8RZ4I2P+fdrfinFZSDdVOisyzQzfIS6MXOlf6q3LQyiltV9nDZJQCALLa5dzDw=="/>
+                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.5.0/Maelir90-70.delta" sparkle:deltaFrom="70" length="3664030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LObqPsTumGPuyEy1LSb8k9FobZcPQIoAOgjt7F5kImfefFHMmFsM0J021SBwjZPSN3Ac3F+6nRaOX4CdszptDA=="/>
+                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.5.0/Maelir90-66.delta" sparkle:deltaFrom="66" length="3681610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="abpIWODU0dtHo7cz6BJ7XzqYP0icKRw0s7rmSur38WlW2qN2VCIuAW+OBkhE25UsHXJPlOx019CEIpaPHHN+Bw=="/>
+                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.5.0/Maelir90-56.delta" sparkle:deltaFrom="56" length="3803454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YVShRSiB77DSTfgHNFbiKCFxG1WUX7zw7J7/iv42gRHNGbcGeYiS57qogFL7iyuNeSr9/d2ZlQIABHARCtl/CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Mon, 28 Dec 2026 10:28:32 +0100</pubDate>
             <sparkle:version>82</sparkle:version>
@@ -30,20 +45,6 @@
                 <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.2/Maelir73-56.delta" sparkle:deltaFrom="56" length="875882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n+xIxP2I67JlQN0ps5EVyNkvoWrMQbF3zwdaLyVixhHkTB09J2P1ZXA7fP14k3BuAEJoyimgDhc/bm66gRmTBg=="/>
                 <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.2/Maelir73-45.delta" sparkle:deltaFrom="45" length="903158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BSwe6FmT4Q2C7j8tMxZTEMyiiBRDTQUraxoXZ14c/SE3dCgH5iN7DO/zyUwskVlSxINSKj03j4V6zsyrlof8CA=="/>
                 <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.2/Maelir73-41.delta" sparkle:deltaFrom="41" length="904546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7UEQ4TzpbPxL2NObWb5szpDh63ltjdvoesbmclz8MbAF43k0ByvCHJY29L2EzJTNNNRZO59OuM7FuPvGrKZ7CA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.3.1</title>
-            <pubDate>Sat, 26 Dec 2026 19:41:57 +0100</pubDate>
-            <sparkle:version>70</sparkle:version>
-            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.1/Maelir-1.3.1.zip" length="4921546" type="application/octet-stream" sparkle:edSignature="eF3feECeIPNYDjep9hwSSARjYUV5FiHP9AA1A0jopcr4T/OJKvLvwg+EvFMVJYQDeD859nEsYWZwUL4yxcsQBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.1/Maelir70-66.delta" sparkle:deltaFrom="66" length="425742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IvsIU7R2EyfkUejYDWyBHX/x0nFc33eQl6YWfOuabmMwrFlmD3pHlbCS2Z9PZ0vp4l6Xos9dF0B15EhGpBBHAw=="/>
-                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.1/Maelir70-56.delta" sparkle:deltaFrom="56" length="852278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jfgQK1QqoOeVO+T7oLYV9+vTdT+8LApt0fsa0cjma0Ey4efx48akPTLWBUqzlpX8g4aL4BOefurZ2mj7hvRcDQ=="/>
-                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.1/Maelir70-45.delta" sparkle:deltaFrom="45" length="888086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jottu9xdpy4obtZdW7tSlCgcyRk/N65W55RcRbe/4Rsu9KHyRkzCv5mLZ+HVS2WJMF73UNg23pRPewAJbTpUDA=="/>
-                <enclosure url="https://github.com/saerdna24/Maelir-releases/releases/download/v1.3.1/Maelir70-41.delta" sparkle:deltaFrom="41" length="888178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NxBrAMcZTa6t4lE1Gylu0gpCSkauhvydbstGG02YPL14xQ0cpAj80w9tpl6VonlOPZ4VmWoCSsnYQC4kTooLDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
